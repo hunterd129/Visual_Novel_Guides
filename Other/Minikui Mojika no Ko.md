@@ -18,7 +18,7 @@
 06. Look at Miyu
 07. Look at Kirara
 08. Look at Naruko
-09. Look at Miyu - *Unlocks "Miyu's ending"*
+09. Look at Miyu - *Unlocks "Miyu's ending" achievement*
 
 ### **Tsubomi Gumi**
 
@@ -42,10 +42,13 @@
 ![Kirara](.imgs/charArt/mojika/kirara.jpg)
 
 * **[LOAD 04]**
-01. **Avoid** look at Gumi
+01. **Avoid** looking at Gumi
 02. Look at Kirara
 03. Look at Kirara
-04. Look at Kirara - *Unlocks "Kirara's ending" achievement*
+* **[SAVE 05]**
+04. Look at Kirara
+05. Look at Kirara
+06. Look at Kirara - *Unlocks "Kirara's ending" achievement*
 
 ### **Hana Tsubaki**
 
@@ -79,10 +82,10 @@
 06. Look at Gumi
 07. Look at Kirara
 08. Look at the Audience
-08. Look at the Audience
-09. Look at Tsubaki
+09. Look at the Audience
 10. Look at Tsubaki
-11. Look at Miyu - *Unlocks "The white room" achievement*
+11. Look at Tsubaki
+12. Look at Miyu - *Unlocks "The white room" achievement*
 
 ### **Bad End - Konsei**
 
@@ -96,7 +99,7 @@
 05. Look at Kirara
 06. ****Avoid**** looking at Miyu - *Kirara if not using patch*
 * **[SAVE 06]**
-07. ****Avoid**** looking at Gumi x3 - *Unlocks "Goldfish bowl" achievement*
+07. **Avoid** looking at Gumi x3 - *Unlocks "Goldfish bowl" achievement*
 08. Look at Gumi
 09. ****Avoid**** looking at Gumi x2
 10. Look up inside the Locker
