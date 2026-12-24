@@ -12,21 +12,23 @@
 
 ![Kyouka](.imgs/charArt/kyouka.jpg)
 
-* **[Choose any]**
-* **[Choose any]**
-01. Kyouka
-02. Go
+01. **[Choose any]**
+02. **[Choose any]**
+* **[SAVE 1]**
+
+03. Kyouka
+04. Go
 
 ### **Reika bonus scene**
 
 ![Reika](.imgs/charArt/reika.jpg)
 
-* **[Choose any]**
-* **[Choose any]**
+* **[LOAD 1]**
+
 01. Reika
 02. Don't go
-* **[Choose any]**
-* **[Choose any]**
+03. **[Choose any]**
+04. **[Choose any]**
 
 > **After Route clear:**
 > In main menu go to Extra, Scene Replay, Extra,
@@ -52,7 +54,7 @@
 03. Other choices -> Aya's room
 04. Other choices -> Reika's room (X2)
 * I'll go and give her the samples -> **Akiko H-scene**
-* I won't carry them today -> **Skip H-scene**
+* I won't carry them today -> **Skip H-scene** Proceed to normal Tae ending
 
 > To simplify the steps in case you aren't interested in the bonus H-scene,
 > just choose differently from above.

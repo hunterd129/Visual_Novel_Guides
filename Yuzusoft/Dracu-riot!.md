@@ -12,8 +12,11 @@
 ![Miu](.imgs/charArt/dracuRiot/miu.jpg)
 
 * **[SAVE 01]**
+
 01. Go with Miu
+
 * **[SAVE 02]**
+
 02. It's all about the shape
 03. Maybe not
 04. No choice, so just do it
@@ -25,6 +28,7 @@
 ![Azusa](.imgs/charArt/dracuRiot/azusa.jpg)
 
 * **[LOAD 01]**
+
 01. Go with Mera
 02. Bigger doesn't mean better
 03. Maybe not
@@ -37,8 +41,11 @@
 ![Rio](.imgs/charArt/dracuRiot/rio.jpg)
 
 * **[LOAD 02]**
+
 01. Go big or go home
+
 * **[SAVE 03]**
+
 02 Ask Inamura-san out as thanks
 03 I can't possibly do that
 04 Find some other way
@@ -50,6 +57,7 @@
 ![Elina](.imgs/charArt/dracuRiot/elina.jpg)
 
 * **[LOAD 02]**
+
 01. Girls aren't just about their breasts
 02. Maybe not
 03. I can't possibly do that
@@ -62,6 +70,7 @@
 ![Nicola](.imgs/charArt/dracuRiot/nicola.jpg)
 
 * **[LOAD 03]**
+
 01. Maybe not
 02. I can't possibly do that
 03. Find some other way
@@ -71,6 +80,7 @@
 ### **Normal Ending**
 
 * **[LOAD 01]**
+
 01. Go with Mera
 02. Go big or go home
 03. Maybe not

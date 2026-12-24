@@ -9,12 +9,15 @@
 ![Miyu](.imgs/charArt/mojika/miyu.jpg)
 
 * **[SAVE 01]**
+
 01. Look at Miyu - *Unlocks "Used the power of wordsight" achievement*
 02. Look at Kirara
 03. Look at Miyu
 04. Look at Gumi
 05. Look at Gumi
+
 * **[SAVE 02]**
+
 06. Look at Miyu
 07. Look at Kirara
 08. Look at Naruko
@@ -25,27 +28,35 @@
 ![Gumi](.imgs/charArt/mojika/gumi.jpg)
 
 * **[LOAD 02]**
+
 01. **Avoid** looking at Miyu
 02. Look up inside the locker
+
 * **[SAVE 03]**
+
 03. Look at *?* in the shrine
 04. Look at Konomi
 05. Look at Gumi
+
 * **[SAVE 04]**
+
 06. Look at Gumi
 07. Look at Gumi
 08. Look at Gumi
-09. Look at Gumi - *Unlocks "Gumi's ending" achievement
+09. Look at Gumi - *Unlocks "Gumi's ending" achievement*
 
 ### **Kuki Kirara**
 
 ![Kirara](.imgs/charArt/mojika/kirara.jpg)
 
 * **[LOAD 04]**
+
 01. **Avoid** looking at Gumi
 02. Look at Kirara
 03. Look at Kirara
+
 * **[SAVE 05]**
+
 04. Look at Kirara
 05. Look at Kirara
 06. Look at Kirara - *Unlocks "Kirara's ending" achievement*
@@ -55,6 +66,7 @@
 ![Tsubaki](.imgs/charArt/mojika/tsubaki.jpg)
 
 * **[LOAD 05]**
+
 01. **Avoid** looking at Kirara
 02. Look at Miyu
 03. Look at Gumi
@@ -74,6 +86,7 @@
 ![White room](.imgs/coverArt/whiteRoom.jpg)
 
 * **[LOAD 03]**
+
 01. **Avoid** looking at the Shrine
 02. Look at Konomi
 03. Look at Gumi
@@ -92,13 +105,16 @@
 ![Konsei](.imgs/coverArt/konsei.jpg)
 
 * **[LOAD 01]**
+
 01. **Avoid** looking at Miyu x6 - *Unlocks "Wind chime" achievement*
 02. Look at Miyu
 03. Look at Kirara
 04. Look at Miyu
 05. Look at Kirara
 06. ****Avoid**** looking at Miyu - *Kirara if not using patch*
+
 * **[SAVE 06]**
+
 07. **Avoid** looking at Gumi x3 - *Unlocks "Goldfish bowl" achievement*
 08. Look at Gumi
 09. ****Avoid**** looking at Gumi x2
@@ -121,6 +137,7 @@
 ![Naruko](.imgs/charArt/mojika/naruko.jpg)
 
 * **[LOAD 06]**
+
 01. **Avoid** looking at Gumi x2
 02. Look at Gumi
 03. **Avoid** looking at Gumi x2
