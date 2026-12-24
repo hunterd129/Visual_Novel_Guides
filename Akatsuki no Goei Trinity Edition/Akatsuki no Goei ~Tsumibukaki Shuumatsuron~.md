@@ -11,20 +11,20 @@
 * I should recap what happened
 * … I should accompany her
 * Jogging time
-* **[SAVE 1]**
+* **[SAVE 01]**
 * Don't go out
 * Sleep in Tsuki's room
 * Talk about his future
-* **[SAVE 2]**
+* **[SAVE 02]**
 * I Want a million choices
 * Window
 * Go take a bath now
-* **[SAVE 3]**
+* **[SAVE 03]**
 * Return to the mansion
 * We're friends
 * Go to the bookstore
 * Nah, fuck that.
-* **[SAVE 4]**
+* **[SAVE 04]**
 * I should listen to Reika
 * Fishing
 * Eroge (X3)
@@ -32,7 +32,7 @@
 * Reika
 * Go to the beach
 * Give up
-* **[SAVE 5]**
+* **[SAVE 05]**
 * Pass right by
 * Pin her down
 * Sit by myself
@@ -43,7 +43,7 @@
 
 ![Kiyomi](.imgs/charArt/kiyomi.jpg)
 
-* **[LOAD 1]**
+* **[LOAD 01]**
 * Train Station
 * I shoulnd't do this
 * Talk about his studies
@@ -51,7 +51,7 @@
 * Go to Naoto's room
 * Wait a bnit before going
 * Return to the mansion
-* **[SAVE 6]**
+* **[SAVE 06]**
 * We're friends
 * Go to the bookstore
 * Sure, why not?
@@ -63,8 +63,8 @@
 
 ![Akemi](.imgs/charArt/akemi.jpg)
 
-* **[LOAD 1]**
-* Acamdemy
+* **[LOAD 01]**
+* Academy
 * I shouldn't do this
 * Talk about his hobbies
 * I want a million choices
@@ -76,21 +76,21 @@
 * Nah, fuck that.
 * I should listen to Reika
 * Collecting things
-* **[SAVE 7]**
+* **[SAVE 07]**
 * Head to New Rise
 
 ### **Tamiya Sayo**
 
 ![Sayo](.imgs/charArt/sayo.jpg)
 
-* **[LOAD 7]**
+* **[LOAD 07]**
 * Talk for a little longer
 
 ### **Shion**
 
 ![Shion](.imgs/charArt/shion.jpg)
 
-* **[LOAD 2]**
+* **[LOAD 02]**
 * Two options is better
 * Go to Ryuu's room
 * Wait a bit before going
@@ -112,7 +112,7 @@
 
 ![Kaoru](.imgs/charArt/kaoru.jpg)
 
-* **[load 3]**
+* **[load 03]**
 * Call Kaoru
 * … Could we be something more?
 * Return to the Academy
@@ -135,7 +135,7 @@
 
 > **NOTE: Must clear Kaoru & Reika bad end**
 
-* **[LOAD 5]**
+* **[LOAD 05]**
 * Talk to her
 * Sit with Yuuki
 * Do nothing
@@ -147,10 +147,10 @@
 
 > **NOTE: Must clear Reika true end**
 
-* **[LOAD 4]**
+* **[LOAD 04]**
 * Shouko requires my attention now
 * Collecting things
-* **[SAVE 8]**
+* **[SAVE 08]**
 * Investigate the Organization
 * Go after her
 * Fuck thanking him
@@ -160,7 +160,7 @@
 
 ![Kaede](.imgs/charArt/kaede.jpg)
 
-* **[LOAD 8]**
+* **[LOAD 08]**
 * Check the Prohibited Zone out
 * I shouldn't press my luck
 * Fuck thanking him
@@ -170,29 +170,29 @@
 
 ![Anzu](.imgs/charArt/anzu.jpg)
 
-* **[LOAD 8]**
+* **[LOAD 08]**
 * Grab a bite
 * I shouldn't press my luck
-* **[SAVE 9]**
+* **[SAVE 09]**
 * Anzu
 
 ### **Kanako**
 
 ![Kanako](.imgs/charArt/kanako.jpg)
 
-* **[LOAD 9]**
+* **[LOAD 09]**
 * Kanako
 
 ### **Haku**
 
 ![Haku](.imgs/charArt/haku.jpg)
 
-* **[LOAD 9]**
+* **[LOAD 09]**
 * Haku
 
 ### **Nakazato Shouko**
 
 ![Shouko](.imgs/charArt/shouko.jpg)
 
-* **[LOAD 9]**
+* **[LOAD 09]**
 * Shouko

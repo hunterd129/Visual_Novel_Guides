@@ -11,66 +11,66 @@
 
 ![Kanna](.imgs/charArt/cafeStella/kanna.jpg)
 
-* Part with my memories
-* **[SAVE 1]**
-* Accept the job offer
-* **[SAVE 2]**
-* The omelet rice
-* **[SAVE 3]**
-* Practice with Kanna
-* Practice cooking as usual
-* Take my break now
-* Go home with Suzune-san
+01. Part with my memories
+* **[SAVE 01]**
+02. Accept the job offer
+* **[SAVE 02]**
+03. The omelet rice
+* **[SAVE 03]**
+04. Practice with Kanna
+05. Practice cooking as usual
+06. Take my break now
+07. Go home with Suzune-san
 
 ### **Shiki Natsume**
 
 ![Natsume](.imgs/charArt/cafeStella/natsume.jpg)
 
-* **[LOAD 2]**
-* The black tea
-* **[SAVE 4]**
-* Practice with Nozomi
-* **[SAVE 5]**
-* Take a short break first
-* Let Suzune-san go first
-* Go home with Suzune-san
+* **[LOAD 02]**
+01. The black tea
+* **[SAVE 04]**
+02. Practice with Nozomi
+* **[SAVE 05]**
+03. Take a short break first
+04. Let Suzune-san go first
+05. Go home with Suzune-san
 
 ### **Sumizome Nozomi**
 
 ![Nozomi](.imgs/charArt/cafeStella/nozomi.jpg)
 
-* **[LOAD 3]**
-* Practice with Nozomi
-* Hone my waiter skill
-* Take my break now
-* Walk Nozomi home
+* **[LOAD 03]**
+01. Practice with Nozomi
+02. Hone my waiter skill
+03. Take my break now
+04. Walk Nozomi home
 
 ### **Hiuchidani Mei**
 
 ![Mei](.imgs/charArt/cafeStella/mei.jpg)
 
-* **[LOAD 4]**
-* Practice with Mei
-* Check on the dining floor
-* Take my break now
-* Go home with Suzune-san
+* **[LOAD 04]**
+01. Practice with Mei
+02. Check on the dining floor
+03. Take my break now
+04. Go home with Suzune-san
 
 ### **Shioyama Suzune (Bonus Route)**
 
 ![Suzune](.imgs/charArt/cafeStella/suzune.jpg)
 
-* **[LOAD 5]**
-* Practice cooking as usual
-* Take my break now
-* Go home with Suzune-san
+* **[LOAD 05]**
+01. Practice cooking as usual
+02. Take my break now
+03. Go home with Suzune-san
 
 ### Bad End
 
-* **[LOAD 1]**
-* Refuse the job offer
+* **[LOAD 01]**
+01. Refuse the job offer
 
 ### Normal End
 
-* **[LOAD 5]**
-* Practice cooking as usual
-* Walk Nozomi home
+* **[LOAD 05]**
+01. Practice cooking as usual
+02. Walk Nozomi home

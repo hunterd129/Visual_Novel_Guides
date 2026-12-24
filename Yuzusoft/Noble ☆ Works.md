@@ -11,59 +11,59 @@
 
 ![Akari](.imgs/charArt/nobleWorks/akari.jpg)
 
-* Take the job
-* **[SAVE 1]**
-* I think she's cute
-* Report on what happened until now
-* Well, if possible…
+01. Take the job
+* **[SAVE 01]**
+02. I think she's cute
+03. Report on what happened until now
+04. Well, if possible…
 * **[Choose any option]**
-* Revenge for yesterday
+05. Revenge for yesterday
 * **[Choose any option]**
-* Endure it
-* Go to the cafe
-* Watch
-* **No Akari related Choices, so choose any:**
+06. Endure it
+07. Go to the cafe
+08. Watch
+09. **No Akari related Choices, so choose any:**
    * Go to listen -> Hinata
    * Ignore it and return home -> Shizuru
    * Accompany Maya until she leaves -> Maya
-* Unfortunately, I must decline
-* Well-shaped breasts
+10. Unfortunately, I must decline
+11. Well-shaped breasts
 * **[Choose any option]**
-* **No Akari related Choices, so choose any:**
+12. **No Akari related Choices, so choose any:**
    * Tests are worse -> Maya
    * Parties are worse -> Shizuru
-* Sorry, but this time is…
-* Go borrow from Ojou-sama
-* Go to check on her
+13. Sorry, but this time is…
+14. Go borrow from Ojou-sama
+15. Go to check on her
 
 ### **Tsukiyama Sena**
 
 ![Sena](.imgs/charArt/nobleWorks/sena.jpg)
 
-* **[LOAD 1]**
-* I guess she's average…
-* **[SAVE 2]**
-* Rest at a place that looks empty
-* **[SAVE 3]**
-* **(Choice only appears on second playthrough)** Search inside
+* **[LOAD 01]**
+01. I guess she's average…
+* **[SAVE 02]**
+02. Rest at a place that looks empty
+* **[SAVE 03]**
+03. **(Choice only appears on second playthrough)** Search inside
 * **[Choose any option]**
-* Revenge… Can wait
+04. Revenge… Can wait
 * **[Choose any option]**
-* Go make a request
-* Watch
-* **No Sena related choices, so choose any:**
+05. Go make a request
+06. Watch
+07. **No Sena related choices, so choose any:**
    * Go to listen -> Hinata
    * Ignore it and return home -> Shizuru
    * Accompany Maya until she leaves -> Maya
-* Unfortunately, I must decline
-* Huge breasts
+08. Unfortunately, I must decline
+09. Huge breasts
 * **[Choose any option]**
-* **No Sena related choices, so choose any:**
+10. **No Sena related choices, so choose any:**
    * Tests are worse -> Maya
    * Parties are worse -> Shizuru
-* Sorry, but this time is…
-* Go borrow from Tsukiyama-san
-* She should be all right
+11. Sorry, but this time is…
+12. Go borrow from Tsukiyama-san
+13. She should be all right
 * **[Optional h-scene choice]**
    * Yes, a gentleman. So a gentlemanly punishment it is -> Skip h-scene
    * Yes, a gentleman. A gentlemanly type of pervert -> h-scene
@@ -72,78 +72,78 @@
 
 ![Hinata](.imgs/charArt/nobleWorks/hinata.jpg)
 
-* **[LOAD 2]**
-* Report on what happened until now
-* Well, if possible…
+* **[LOAD 02]**
+01. Report on what happened until now
+02. Well, if possible…
 * **[Choose any option]**
-* Revenge… can wait
-* I'll teach you
-* Endure it
-* **[SAVE 4]**
-* Watch
-* Go to listen
-* Unfortunately, I must decline
-* Tiny breasts
+03. Revenge… can wait
+04. I'll teach you
+05. Endure it
+* **[SAVE 04]**
+06. Watch
+07. Go to listen
+08. Unfortunately, I must decline
+09. Tiny breasts
 * **[Choose any option]**
-* **No Hinata related choices, so choose any:**
+10. **No Hinata related choices, so choose any:**
    * Tests are worse -> Maya
    * Parties are worse -> Shizuru
-* Study together
-* She should be all right
+11. Study together
+12. She should be all right
 
 ### **Masamune Shizuru**
 
 ![Shizuru](.imgs/charArt/nobleWorks/shizuru.jpg)
 
-* **[LOAD 5]**
-* Give a hint
-* Ignore it and return home
-* Go shopping
-* Parties are worse
-* Sorry, but this time is…
+* **[LOAD 05]**
+01. Give a hint
+02. Ignore it and return home
+03. Go shopping
+04. Parties are worse
+05. Sorry, but this time is…
 * **[Choose any option]**
-* She should be all right
+06. She should be all right
 
 ### **Nagamitsu Maya**
 
 ![Maya](.imgs/charArt/nobleWorks/maya.jpg)
 
-* **[LOAD 5]**
-* Watch
-* Accompany Maya until she leaves
-* Unfortunately, I must decline
-* Well-shaped breasts
-* Tests are worse
-* Sorry, but this time is…
-* **No Maya related choices, so choose any:**
+* **[LOAD 05]**
+01. Watch
+02. Accompany Maya until she leaves
+03. Unfortunately, I must decline
+04. Well-shaped breasts
+05. Tests are worse
+06. Sorry, but this time is…
+07. **No Maya related choices, so choose any:**
    * Go borrow from Ojou-sama -> Akari
    * Go Borrow from Tsukiyama-san -> Sena
-* She should be all right
+08. She should be all right
 
 ### **Yasutsuna Hotaru (Bonus Route)**
 
 ![Hotaru](.imgs/charArt/nobleWorks/hotaru.jpg)
 
-* **[LOAD 3]**
-* Search outside the academy
-* Well, if possible…
+* **[LOAD 03]**
+01. Search outside the academy
+02. Well, if possible…
 * **[Choose any option]**
-* Revenge… Can wait
-* Perhaps I'll try asking Sensei
-* **No Hotaru related choices, so choose any:**
+03. Revenge… Can wait
+04. Perhaps I'll try asking Sensei
+05. **No Hotaru related choices, so choose any:**
    * I'll teach you -> Hinata
    * I'll Introduce you to somebody else -> Maya
-* Endure it
-* Watch
-* **No Hotaru related choices, so choose any:**
+06. Endure it
+07. Watch
+08. **No Hotaru related choices, so choose any:**
    * Tests are worse -> Maya
    * Parties are worse -> Shizuru
-* Sorry, but this time is…
-* Hurry up and leave
-* **No Hotaru related choices, so choose any:**
+09. Sorry, but this time is…
+10. Hurry up and leave
+11. **No Hotaru related choices, so choose any:**
    * Go borrow from Ojou-sama -> Akari
    * Go borrow from Tsukiyama-san -> Sena
-* She should be all right
+12. She should be all right
 
 ### Bad End Choices
 

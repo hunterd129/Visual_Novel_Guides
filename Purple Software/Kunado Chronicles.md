@@ -12,23 +12,23 @@
 ![yuuri](.imgs/charArt/kunaChro/yuuri.jpg)
 
 * **[SAVE 1]**
-* I love you with all my heart, Yuri
+01. I love you with all my heart, Yuri
 
 ### **Akane & Aoi/Futaba Twins**
 
 ![akane](.imgs/charArt/kunaChro/akane.jpg)
 
 * **[LOAD 1]**
-* I'll show you more of the future
+01. I'll show you more of the future
 * **[SAVE 2]**
-* I love both of you
+02. I love both of you
 
 ### **Haruhime**
 
 ![haruhime](.imgs/charArt/kunaChro/haruhime.jpg)
 
 * **[LOAD 2]**
-* I'll take you two by the hand into the future
+01. I'll take you two by the hand into the future
 * **[After Stories] From Main Menu**
 
 ## **Parallel Stories**

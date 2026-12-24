@@ -14,25 +14,25 @@
 ![risa](.imgs/charArt/aoiTori/risa.jpg)
 
 * **[SAVE 1]**
-* Risa
+01. Risa
 
 ### **Sayo Kurosaki**
 
 ![sayo](.imgs/charArt/aoiTori/sayo.jpg)
 
 * **[LOAD 1]**
-* Sayo
+01. Sayo
 
 ### **Mary Harker**
 
 ![mary](.imgs/charArt/aoiTori/mary.jpg)
 
 * **[LOAD 1]**
-* Mary
+01. Mary
 
 ### **Akari Umino**
 
 ![akari](.imgs/charArt/aoiTori/akari.jpg)
 
 * *From Main menu, select **Akari's Story***
-* I love this world
+01. I love this world

@@ -25,7 +25,7 @@
 * Shave like a normal person
 * I'm curious about her
 * Gotta give them a present
-* **[SAVE 1]**
+* **[SAVE 01]**
 * Reika
 * Show them my student card
 * Go in big dick style, literally
@@ -43,7 +43,7 @@
 
 ![Aya](.imgs/charArt/aya.jpg)
 
-* **[LOAD 1]**
+* **[LOAD 01]**
 * Aya
 * Ask
 * Imagine it
@@ -62,7 +62,7 @@
 
 ![Tae](.imgs/charArt/tae.jpg)
 
-* **[LOAD 1]**
+* **[LOAD 01]**
 * Tae
 * Wake her up normally
 * Let out ghastly screams
@@ -71,7 +71,7 @@
 
 ![Tsuki](.imgs/charArt/tsuki.jpg)
 
-* **[LOAD 1]**
+* **[LOAD 01]**
 * Tsuki
 * Grope them
 * Eat some nuts
@@ -85,9 +85,9 @@
 
 ![Moe](.imgs/charArt/moe.jpg)
 
-* **[LOAD 1]**
+* **[LOAD 01]**
 * Moe
-* **[SAVE 2]**
+* **[SAVE 02]**
 * Go leave Kaoru be **(Only appears after clearing Moe's route)**
 * Tie my hands and feet
 * Go
@@ -99,7 +99,7 @@
 
 ![Kaoru](.imgs/charArt/kaoru.jpg)
 
-* **[LOAD 2]**
+* **[LOAD 02]**
 * Go see what's up with him
 * Tie my hands and feet
 * Don't go

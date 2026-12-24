@@ -9,58 +9,58 @@
 ![Miyu](.imgs/charArt/mojika/miyu.jpg)
 
 * **[SAVE 01]**
-1. Look at Miyu - *Unlocks "Used the power of wordsight" achievement*
-2. Look at Kirara
-3. Look at Miyu
-4. Look at Gumi
-5. Look at Gumi
+01. Look at Miyu - *Unlocks "Used the power of wordsight" achievement*
+02. Look at Kirara
+03. Look at Miyu
+04. Look at Gumi
+05. Look at Gumi
 * **[SAVE 02]**
-6. Look at Miyu
-7. Look at Kirara
-8. Look at Naruko
-9. Look at Miyu - *Unlocks "Miyu's ending"*
+06. Look at Miyu
+07. Look at Kirara
+08. Look at Naruko
+09. Look at Miyu - *Unlocks "Miyu's ending"*
 
 ### **Tsubomi Gumi**
 
 ![Gumi](.imgs/charArt/mojika/gumi.jpg)
 
 * **[LOAD 02]**
-1. **Avoid** looking at Miyu
-2. Look up inside the locker
+01. **Avoid** looking at Miyu
+02. Look up inside the locker
 * **[SAVE 03]**
-3. Look at *?* in the shrine
-4. Look at Konomi
-5. Look at Gumi
+03. Look at *?* in the shrine
+04. Look at Konomi
+05. Look at Gumi
 * **[SAVE 04]**
-6. Look at Gumi
-7. Look at Gumi
-8. Look at Gumi
-9. Look at Gumi - *Unlocks "Gumi's ending" achievement
+06. Look at Gumi
+07. Look at Gumi
+08. Look at Gumi
+09. Look at Gumi - *Unlocks "Gumi's ending" achievement
 
 ### **Kuki Kirara**
 
 ![Kirara](.imgs/charArt/mojika/kirara.jpg)
 
 * **[LOAD 04]**
-1. **Avoid** look at Gumi
-2. Look at Kirara
-3. Look at Kirara
-4. Look at Kirara - *Unlocks "Kirara's ending" achievement*
+01. **Avoid** look at Gumi
+02. Look at Kirara
+03. Look at Kirara
+04. Look at Kirara - *Unlocks "Kirara's ending" achievement*
 
 ### **Hana Tsubaki**
 
 ![Tsubaki](.imgs/charArt/mojika/tsubaki.jpg)
 
 * **[LOAD 05]**
-1. **Avoid** looking at Kirara
-2. Look at Miyu
-3. Look at Gumi
-4. Look at Kirara
-5. **Avoid** looking at the audience
-6. Look at Konomi
-7. Look at the audience
-8. Look at Tsubaki
-9. Look at Tsubaki
+01. **Avoid** looking at Kirara
+02. Look at Miyu
+03. Look at Gumi
+04. Look at Kirara
+05. **Avoid** looking at the audience
+06. Look at Konomi
+07. Look at the audience
+08. Look at Tsubaki
+09. Look at Tsubaki
 10. Look at Tsubaki
 11. Look at Tsubaki
 12. Look at Tsubaki
@@ -71,16 +71,16 @@
 ![White room](.imgs/coverArt/whiteRoom.jpg)
 
 * **[LOAD 03]**
-1. **Avoid** looking at the Shrine
-2. Look at Konomi
-3. Look at Gumi
-4. **Avoid** looking at Kirara
-5. Look at Miyu
-6. Look at Gumi
-7. Look at Kirara
-8. Look at the Audience
-8. Look at the Audience
-9. Look at Tsubaki
+01. **Avoid** looking at the Shrine
+02. Look at Konomi
+03. Look at Gumi
+04. **Avoid** looking at Kirara
+05. Look at Miyu
+06. Look at Gumi
+07. Look at Kirara
+08. Look at the Audience
+08. Look at the Audience
+09. Look at Tsubaki
 10. Look at Tsubaki
 11. Look at Miyu - *Unlocks "The white room" achievement*
 
@@ -89,16 +89,16 @@
 ![Konsei](.imgs/coverArt/konsei.jpg)
 
 * **[LOAD 01]**
-1. **Avoid** looking at Miyu x6 - *Unlocks "Wind chime" achievement*
-2. Look at Miyu
-3. Look at Kirara
-4. Look at Miyu
-5. Look at Kirara
-6. ****Avoid**** looking at Miyu - *Kirara if not using patch*
+01. **Avoid** looking at Miyu x6 - *Unlocks "Wind chime" achievement*
+02. Look at Miyu
+03. Look at Kirara
+04. Look at Miyu
+05. Look at Kirara
+06. ****Avoid**** looking at Miyu - *Kirara if not using patch*
 * **[SAVE 06]**
-7. ****Avoid**** looking at Gumi x3 - *Unlocks "Goldfish bowl" achievement*
-8. Look at Gumi
-9. ****Avoid**** looking at Gumi x2
+07. ****Avoid**** looking at Gumi x3 - *Unlocks "Goldfish bowl" achievement*
+08. Look at Gumi
+09. ****Avoid**** looking at Gumi x2
 10. Look up inside the Locker
 11. Look at *?* in the Shrine
 12. Look at Konomi
@@ -118,15 +118,15 @@
 ![Naruko](.imgs/charArt/mojika/naruko.jpg)
 
 * **[LOAD 06]**
-1. **Avoid** looking at Gumi x2
-2. Look at Gumi
-3. **Avoid** looking at Gumi x2
-4. Look up inside the Locker
-5. **Avoid** looking up in the shrine
-6. **Avoid** looking at Konomi
-7. Look at Gumi
-8. **Avoid** looking at Kirara x3 - *Unlocks "Origami cranes" achievement*
-9. Look at Kirara
+01. **Avoid** looking at Gumi x2
+02. Look at Gumi
+03. **Avoid** looking at Gumi x2
+04. Look up inside the Locker
+05. **Avoid** looking up in the shrine
+06. **Avoid** looking at Konomi
+07. Look at Gumi
+08. **Avoid** looking at Kirara x3 - *Unlocks "Origami cranes" achievement*
+09. Look at Kirara
 10. **Avoid** looking at Kirara
 11. Look at Miyu
 12. Look at Gumi

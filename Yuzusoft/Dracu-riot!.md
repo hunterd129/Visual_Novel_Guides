@@ -11,70 +11,70 @@
 
 ![Miu](.imgs/charArt/dracuRiot/miu.jpg)
 
-* **[SAVE 1]**
-* Go with Miu
-* **[SAVE 2]**
-* It's all about the shape
-* Maybe not
-* No choice, so just do it
-* Do it
-* Offer to apply sunscreen for her
+* **[SAVE 01]**
+01. Go with Miu
+* **[SAVE 02]**
+02. It's all about the shape
+03. Maybe not
+04. No choice, so just do it
+05. Do it
+06. Offer to apply sunscreen for her
 
 ### **Mera Azusa**
 
 ![Azusa](.imgs/charArt/dracuRiot/azusa.jpg)
 
-* **[LOAD 1]**
-* Go with Mera
-* Bigger doesn't mean better
-* Maybe not
-* I can't possibly do that
-* Find some other way
-* Have Mera help out
+* **[LOAD 01]**
+01. Go with Mera
+02. Bigger doesn't mean better
+03. Maybe not
+04. I can't possibly do that
+05. Find some other way
+06. Have Mera help out
 
 ### **Inamura Rio**
 
 ![Rio](.imgs/charArt/dracuRiot/rio.jpg)
 
-* **[LOAD 2]**
-* Go big or go home
-* **[SAVE 3]**
-* Ask Inamura-san out as thanks
-* I can't possibly do that
-* Find some other way
-* I'll be fine alone
-* Then i'm counting with you, Inamura-san
+* **[LOAD 02]**
+01. Go big or go home
+* **[SAVE 03]**
+02 Ask Inamura-san out as thanks
+03 I can't possibly do that
+04 Find some other way
+05 I'll be fine alone
+06 Then i'm counting with you, Inamura-san
 
 ### **Elina Olegovna Oven**
 
 ![Elina](.imgs/charArt/dracuRiot/elina.jpg)
 
-* **[LOAD 2]**
-* Girls aren't just about their breasts
-* Maybe not
-* I can't possibly do that
-* Do it
-* Don't say anything
-* Then i'm counting on you, Elina
+* **[LOAD 02]**
+01. Girls aren't just about their breasts
+02. Maybe not
+03. I can't possibly do that
+04. Do it
+05. Don't say anything
+06. Then i'm counting on you, Elina
 
 ### **Nicola Cepheus (Bonus Route)**
 
 ![Nicola](.imgs/charArt/dracuRiot/nicola.jpg)
 
-* **[LOAD 3]**
-* Maybe not
-* I can't possibly do that
-* Find some other way
-* I'll be fine alone
-* Then I'm counting on you, Inamura-san
+* **[LOAD 03]**
+01. Maybe not
+02. I can't possibly do that
+03. Find some other way
+04. I'll be fine alone
+05. Then I'm counting on you, Inamura-san
 
 ### **Normal Ending**
 
-* **[LOAD 1]**
-* Go with Mera
-* Go big or go home
-* Maybe not
-* I can't possibly do that
-* Do it
-* Don't say anything
-* I don't want to cause you two any trouble
+* **[LOAD 01]**
+01. Go with Mera
+02. Go big or go home
+03. Maybe not
+04. I can't possibly do that
+05. Do it
+06. Don't say anything
+07. I don't want to cause you two any trouble
