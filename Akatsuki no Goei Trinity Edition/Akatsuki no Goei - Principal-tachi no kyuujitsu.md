@@ -14,15 +14,17 @@
 
 * **[Choose any]**
 * **[Choose any]**
-* Kyouka
-* Go
+01. Kyouka
+02. Go
 
 ### **Reika bonus scene**
 
 ![Reika](.imgs/charArt/reika.jpg)
 
-* Reika
-* Don't go
+* **[Choose any]**
+* **[Choose any]**
+01. Reika
+02. Don't go
 * **[Choose any]**
 * **[Choose any]**
 
@@ -38,17 +40,17 @@
 
 ![Tae](.imgs/charArt/tae.jpg)
 
-* Ok, I'll Stop now
-* Don't do it
+01. Ok, I'll Stop now
+02. Don't do it
 
 #### **Bonus Akiko H-scene: Optional**
 
 ![Akiko](.imgs/charArt/akiko.jpg)
 
-* First floor
-* Second floor
-* Other choices -> Aya's room
-* Other choices -> Reika's room (X2)
+01. First floor
+02. Second floor
+03. Other choices -> Aya's room
+04. Other choices -> Reika's room (X2)
 * I'll go and give her the samples -> **Akiko H-scene**
 * I won't carry them today -> **Skip H-scene**
 
@@ -59,7 +61,7 @@
 
 ![Anzu](.imgs/charArt/anzu.jpg)
 
-* I have to risk it and go outside
-* I can't give up on it now!
-* Slowly approach her
-* It's better to do nothing here
+01. I have to risk it and go outside
+02. I can't give up on it now!
+03. Slowly approach her
+04. It's better to do nothing here
