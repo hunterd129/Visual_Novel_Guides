@@ -1,10 +1,10 @@
-# **Minikui Mojika no Ko / Mokika**
+# Minikui Mojika no Ko / Mokika: Truth Rears Its Ugly Head
 
 ![Minikui cover art](.imgs/coverArt/mojika.jpg)
 
-## **Route Guideline**
+## Route Guideline
 
-### **Futaba Miyu**
+### Futaba Miyu
 
 ![Miyu](.imgs/charArt/mojika/miyu.jpg)
 
@@ -23,7 +23,7 @@
 08. Look at Naruko
 09. Look at Miyu - *Unlocks "Miyu's ending" achievement*
 
-### **Tsubomi Gumi**
+### Tsubomi Gumi
 
 ![Gumi](.imgs/charArt/mojika/gumi.jpg)
 
@@ -45,7 +45,7 @@
 08. Look at Gumi
 09. Look at Gumi - *Unlocks "Gumi's ending" achievement*
 
-### **Kuki Kirara**
+### Kuki Kirara
 
 ![Kirara](.imgs/charArt/mojika/kirara.jpg)
 
@@ -61,7 +61,7 @@
 05. Look at Kirara
 06. Look at Kirara - *Unlocks "Kirara's ending" achievement*
 
-### **Hana Tsubaki**
+### Hana Tsubaki
 
 ![Tsubaki](.imgs/charArt/mojika/tsubaki.jpg)
 
@@ -81,7 +81,7 @@
 12. Look at Tsubaki
 13. Look at Konsei in the Shrine - *Unlocks "Tsubaki's ending" achievement*
 
-### **Bad End - The White Room**
+### Bad End - The White Room
 
 ![White room](.imgs/coverArt/whiteRoom.jpg)
 
@@ -100,7 +100,7 @@
 11. Look at Tsubaki
 12. Look at Miyu - *Unlocks "The white room" achievement*
 
-### **Bad End - Konsei**
+### Bad End - Konsei
 
 ![Konsei](.imgs/coverArt/konsei.jpg)
 
@@ -132,7 +132,7 @@
 21. Look at Tsubaki
 22. Look at Tsubaki - *Unlocks "Konsei" achievement*
 
-### **Konomi Naruko / True End**
+### Konomi Naruko / True End
 
 ![Naruko](.imgs/charArt/mojika/naruko.jpg)
 
@@ -171,6 +171,8 @@
 31. Look at Konomi
 32. Look at the sky - *Unlocks "Naruko's ending" & "A story about the most hideous man in the world" achievements*
 
-### **Clean up**
+### Clean up
+
 * *From main menu, select "Linear Notes"*
+
 * *Unlocks "Thank you for playing" & "You are both hideous and beautiful" achievements*

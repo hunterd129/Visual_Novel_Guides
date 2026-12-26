@@ -1,13 +1,13 @@
-# **Sabbat of the Witch**
+# Sabbat of the Witch
 
 ![Sabbat of the Witch cover Art](.imgs/coverArt/sabbatOfTheWitch.jpg)
 
-## **Route Guideline**
+## Route Guideline
 
 > [!NOTE]
-> Must clear one route before bonus route (Wakana) is available.
+> Must clear one route before Wakana's route is available.
 
-### **Ayachi Nene**
+### Ayachi Nene
 
 ![Nene](.imgs/charArt/sabbatOfTheWitch/nene.jpg)
 
@@ -15,7 +15,7 @@
 
 * **[SAVE 01]**
 
-02. Ask Ayachi-san to do it
+02. Ask Ayachi-San to do it
 03. See the movie later
 
 * **[SAVE 02]**
@@ -30,33 +30,33 @@
 
 * **[SAVE 03]**
 
-11. Probably Ayachi-san
+11. Probably Ayachi-San
 
-### **Ayachi Nene 2nd Route**
+### Ayachi Nene 2nd Route
 
 * Select **RESTART** from title screen
 
-### **Inaba Meguru**
+### Inaba Meguru
 
 ![Meguru](.imgs/charArt/sabbatOfTheWitch/meguru.jpg)
 
 * **[LOAD 01]**
 
-01. Keep working with Inaba-san
+01. Keep working with Inaba-San
 02. … This is difficult
 03. … This is part of the rehearsal
 04. Not really
 05. Answer her normally
 06. Gloss over it
-07. Have Togakushi-senpai tutor me
+07. Have Togakushi-Senpai tutor me
 08. … I can't say it
 09. Compliment her
 
 * **[SAVE 04]**
 
-10. Inaba-san, I guess
+10. Inaba-San, I guess
 
-### **Shiiba Tsumugi**
+### Shiiba Tsumugi
 
 ![Tsumugi](.imgs/charArt/sabbatOfTheWitch/tsumugi.jpg)
 
@@ -64,15 +64,15 @@
 
 01. The band is more important
 
-### **Togakushi Touko**
+### Togakushi Touko
 
 ![Touko](.imgs/charArt/sabbatOfTheWitch/touko.jpg)
 
 * **[LOAD 04]**
 
-01. Hmm… Togakushi-senpai?
+01. Hmm… Togakushi-Senpai?
 
-### **Kariya Wakana (Bonus Route)**
+### Bonus Route - Kariya Wakana
 
 ![Wakana](.imgs/charArt/sabbatOfTheWitch/wakana.jpg)
 
@@ -82,9 +82,9 @@
 02. Maybe, yeah
 03. Play around a little
 04. Gloss over it
-05. Have Togakushi-senpai tutor me
+05. Have Togakushi-Senpai tutor me
 
-### **Normal Ending**
+### Normal Ending
 
 * **[LOAD 04]**
 

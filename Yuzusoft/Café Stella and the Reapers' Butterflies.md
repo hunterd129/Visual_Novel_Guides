@@ -1,13 +1,13 @@
-# **Café Stella and the Reapers' Butterflies**
+# Café Stella and the Reapers' Butterflies
 
 ![Cafe Stella Cover Art](.imgs/coverArt/cafeStella.jpg)
 
-## **ROUTE GUIDELINE**
+## Route Guideline
 
 > [!NOTE]
-> Must clear one route before bonus route (Suzune) is available.
+> Must clear one route before Suzune's route is available.
 
-### **Akizuki Kanna**
+### Akizuki Kanna
 
 ![Kanna](.imgs/charArt/cafeStella/kanna.jpg)
 
@@ -26,9 +26,9 @@
 04. Practice with Kanna
 05. Practice cooking as usual
 06. Take my break now
-07. Go home with Suzune-san
+07. Go home with Suzune-San
 
-### **Shiki Natsume**
+### Shiki Natsume
 
 ![Natsume](.imgs/charArt/cafeStella/natsume.jpg)
 
@@ -43,10 +43,10 @@
 * **[SAVE 05]**
 
 03. Take a short break first
-04. Let Suzune-san go first
-05. Go home with Suzune-san
+04. Let Suzune-San go first
+05. Go home with Suzune-San
 
-### **Sumizome Nozomi**
+### Sumizome Nozomi
 
 ![Nozomi](.imgs/charArt/cafeStella/nozomi.jpg)
 
@@ -57,7 +57,7 @@
 03. Take my break now
 04. Walk Nozomi home
 
-### **Hiuchidani Mei**
+### Hiuchidani Mei
 
 ![Mei](.imgs/charArt/cafeStella/mei.jpg)
 
@@ -66,9 +66,9 @@
 01. Practice with Mei
 02. Check on the dining floor
 03. Take my break now
-04. Go home with Suzune-san
+04. Go home with Suzune-San
 
-### **Shioyama Suzune (Bonus Route)**
+### Bonus Route - Shioyama Suzune
 
 ![Suzune](.imgs/charArt/cafeStella/suzune.jpg)
 
@@ -76,7 +76,7 @@
 
 01. Practice cooking as usual
 02. Take my break now
-03. Go home with Suzune-san
+03. Go home with Suzune-San
 
 ### Bad End
 

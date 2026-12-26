@@ -1,13 +1,13 @@
-# **Noble ☆ Works**
+# Noble ☆ Works
 
 ![Noble works Cover Art](.imgs/coverArt/nobleWorks.jpg)
 
-## **Route Guideline**
+## Route Guideline
 
 > [!NOTE]
 > Must clear one route before bonus route (Hotaru) is available.
 
-### **Kanemoto Akari**
+### Kanemoto Akari
 
 ![Akari](.imgs/charArt/nobleWorks/akari.jpg)
 
@@ -44,7 +44,7 @@
 14. Go borrow from Ojou-sama
 15. Go to check on her
 
-### **Tsukiyama Sena**
+### Tsukiyama Sena
 
 ![Sena](.imgs/charArt/nobleWorks/sena.jpg)
 
@@ -89,7 +89,7 @@
    * Yes, a gentleman. So a gentlemanly punishment it is -> Skip h-scene
    * Yes, a gentleman. A gentlemanly type of pervert -> h-scene
 
-### **Kunihiro Hinata**
+### Kunihiro Hinata
 
 ![Hinata](.imgs/charArt/nobleWorks/hinata.jpg)
 
@@ -119,7 +119,7 @@
 11. Study together
 12. She should be all right
 
-### **Masamune Shizuru**
+### Masamune Shizuru
 
 ![Shizuru](.imgs/charArt/nobleWorks/shizuru.jpg)
 
@@ -135,7 +135,7 @@
 
 06. She should be all right
 
-### **Nagamitsu Maya**
+### Nagamitsu Maya
 
 ![Maya](.imgs/charArt/nobleWorks/maya.jpg)
 
@@ -154,7 +154,7 @@
 
 08. She should be all right
 
-### **Yasutsuna Hotaru (Bonus Route)**
+### Bonus Route - Yasutsuna Hotaru
 
 ![Hotaru](.imgs/charArt/nobleWorks/hotaru.jpg)
 
@@ -188,7 +188,7 @@
 
 12. She should be all right
 
-### Bad End Choices
+### Bad Endings
 
 * Failure to choose "Take the job"
 * Failure to choose "Well, if possible…"

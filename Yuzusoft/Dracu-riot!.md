@@ -1,13 +1,13 @@
-# **Dracu-Riot! Guide**
+# Dracu-Riot! Guide
 
 ![Dracu-riot! cover art](.imgs/coverArt/dracuRiot.jpg)
 
-## **ROUTE GUIDELINE**
+## Route Guideline
 
 > [!NOTE]
 > Must clear one route before bonus route (Nicola) is available.
 
-### **Yarai Miu**
+### Yarai Miu
 
 ![Miu](.imgs/charArt/dracuRiot/miu.jpg)
 
@@ -23,7 +23,7 @@
 05. Do it
 06. Offer to apply sunscreen for her
 
-### **Mera Azusa**
+### Mera Azusa
 
 ![Azusa](.imgs/charArt/dracuRiot/azusa.jpg)
 
@@ -36,7 +36,7 @@
 05. Find some other way
 06. Have Mera help out
 
-### **Inamura Rio**
+### Inamura Rio
 
 ![Rio](.imgs/charArt/dracuRiot/rio.jpg)
 
@@ -52,7 +52,7 @@
 05 I'll be fine alone
 06 Then i'm counting with you, Inamura-san
 
-### **Elina Olegovna Oven**
+### Elina Olegovna Oven
 
 ![Elina](.imgs/charArt/dracuRiot/elina.jpg)
 
@@ -65,7 +65,7 @@
 05. Don't say anything
 06. Then i'm counting on you, Elina
 
-### **Nicola Cepheus (Bonus Route)**
+### Bonus Route - Nicola Cepheus
 
 ![Nicola](.imgs/charArt/dracuRiot/nicola.jpg)
 
@@ -77,7 +77,7 @@
 04. I'll be fine alone
 05. Then I'm counting on you, Inamura-san
 
-### **Normal Ending**
+### Normal Ending
 
 * **[LOAD 01]**
 

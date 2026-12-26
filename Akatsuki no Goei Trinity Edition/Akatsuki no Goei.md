@@ -1,6 +1,6 @@
-# **Akatsuki no Goei**
+# Akatsuki no Goei
 
-## **Route Guideline**
+## Route Guideline
 
 ![Cover Art](.imgs/coverArt/akatsuki.png)
 
@@ -12,7 +12,7 @@
 >
 > Must clear Moe's route before you can read Kaoru's route.
 
-### **Nikaidou Reika**
+### Nikaidou Reika
 
 ![Reika](.imgs/charArt/reika.jpg)
 
@@ -41,11 +41,11 @@
    * Option A
    * Option B
 
-### **Nikaidou Aya**
+### Nikaidou Aya
 
 ![Aya](.imgs/charArt/aya.jpg)
 
-* **[LOAD 01]**
+* [LOAD 01]
 
 01. Aya
 02. Ask
@@ -61,7 +61,7 @@
    * Option A
    * Option B
 
-### **Kurayashiki Tae**
+### Kurayashiki Tae
 
 ![Tae](.imgs/charArt/tae.jpg)
 
@@ -71,7 +71,7 @@
 02. Wake her up normally
 03. Let out ghastly screams
 
-### **Tsuki**
+### Tsuki
 
 ![Tsuki](.imgs/charArt/tsuki.jpg)
 
@@ -86,7 +86,7 @@
    * Option A
    * Option B
 
-### **Kanzaki Moe**
+### Kanzaki Moe
 
 ![Moe](.imgs/charArt/moe.jpg)
 
@@ -96,14 +96,14 @@
 
 * **[SAVE 02]**
 
-02. Go leave Kaoru be **(Only appears after clearing Moe's route)**
+02. Go leave Kaoru be - *Only appears after clearing Moe's route*
 03. Tie my hands and feet
 04. Go
 05. **H-scene choice:**
    * Option A
    * Option B
 
-### **Nanjou Kaoru**
+### Nanjou Kaoru
 
 ![Kaoru](.imgs/charArt/kaoru.jpg)
 

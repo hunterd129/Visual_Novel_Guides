@@ -1,15 +1,15 @@
-# **Akatsuki no Goei Tsumibukaki Shuumatsuron**
+# Akatsuki no Goei Tsumibukaki Shuumatsuron
 
-## **Route Guideline**
+## Route Guideline
 
 ![Cover Art](.imgs/coverArt/tsumibukaki.png)
 
-### **Nikaidou Reika - bad end**
+### Bad End - Nikaidou Reika
 
 ![Reika](.imgs/charArt/reika.jpg)
 
 01. I should recap what happened
-02. … I should accompany her
+02. ... I should accompany her
 03. Jogging time
 
 * **[SAVE 01]**
@@ -29,13 +29,13 @@
 10. Return to the mansion
 11. We're friends
 12. Go to the bookstore
-13. Nah, fuck that.
+13. Nah, fuck that
 
 * **[SAVE 04]**
 
 14. I should listen to Reika
 15. Fishing
-16. Eroge (X3)
+16. Eroge x3
 17. Collecting things
 18. Reika
 19. Go to the beach
@@ -49,18 +49,18 @@
 24. Do nothing
 25. Head to the shopping district with everyone
 
-### **Miyagawa Kiyomi**
+### Miyagawa Kiyomi
 
 ![Kiyomi](.imgs/charArt/kiyomi.jpg)
 
 * **[LOAD 01]**
 
 01. Train Station
-02. I shoulnd't do this
+02. I shouldn't do this
 03. Talk about his studies
 04. Two options is better
 05. Go to Naoto's room
-06. Wait a bnit before going
+06. Wait a bit before going
 07. Return to the mansion
 
 * **[SAVE 06]**
@@ -72,7 +72,7 @@
 12. Collecting things
 13. Should I take a peek?
 
-### **Hiiragi Akemi**
+### Hiiragi Akemi
 
 ![Akemi](.imgs/charArt/akemi.jpg)
 
@@ -95,7 +95,7 @@
 
 13. Head to New Rise
 
-### **Tamiya Sayo**
+### Tamiya Sayo
 
 ![Sayo](.imgs/charArt/sayo.jpg)
 
@@ -103,7 +103,7 @@
 
 01. Talk for a little longer
 
-### **Shion**
+### Shion
 
 ![Shion](.imgs/charArt/shion.jpg)
 
@@ -112,10 +112,10 @@
 01. Two options is better
 02. Go to Ryuu's room
 03. Wait a bit before going
-04. Eat what i caught
+04. Eat what I caught
 05. We're friends
 06. Go to the bookstore
-07. Nah, fuck that.
+07. Nah, fuck that
 08. I should listen to Reika
 09. Collecting things
 10. More choices
@@ -124,16 +124,16 @@
 13. I should try convincing Shion again
 14. Return to the hotel
 15. Give up
-16. Squeeze her tits (X3)
+16. Squeeze her tits x3
 
-### **Nanjou Kaoru**
+### Nanjou Kaoru
 
 ![Kaoru](.imgs/charArt/kaoru.jpg)
 
 * **[load 03]**
 
 01. Call Kaoru
-02. … Could we be something more?
+02. ... Could we be something more?
 03. Return to the Academy
 04. Nah, fuck that.
 05. I should listen to Reika
@@ -148,11 +148,12 @@
 14. Place my hand between her legs
 15. Stay here
 
-### **Nikaidou Reika - true end**
+### True End - Nikaidou Reika
 
 ![Reika](.imgs/charArt/reika.jpg)
 
-> **NOTE: Must clear Kaoru & Reika bad end**
+> [!NOTE]
+> Must clear Kaoru & Reika bad end.
 
 * **[LOAD 05]**
 
@@ -161,11 +162,12 @@
 03. Do nothing
 04. Stay here
 
-### **Mai**
+### Mai
 
 ![Mai](.imgs/charArt/mai.jpg)
 
-> **NOTE: Must clear Reika true end**
+> [!NOTE]
+> Must clear Reika true end.
 
 * **[LOAD 04]**
 
@@ -179,7 +181,7 @@
 05. Fuck thanking him
 06. Mai
 
-### **Souma Kaede**
+### Souma Kaede
 
 ![Kaede](.imgs/charArt/kaede.jpg)
 
@@ -190,7 +192,7 @@
 03. Fuck thanking him
 04. Kaede
 
-### **Anzu**
+### Anzu
 
 ![Anzu](.imgs/charArt/anzu.jpg)
 
@@ -203,7 +205,7 @@
 
 03. Anzu
 
-### **Kanako**
+### Kanako
 
 ![Kanako](.imgs/charArt/kanako.jpg)
 
@@ -211,7 +213,7 @@
 
 01. Kanako
 
-### **Haku**
+### Haku
 
 ![Haku](.imgs/charArt/haku.jpg)
 
@@ -219,7 +221,7 @@
 
 01. Haku
 
-### **Nakazato Shouko**
+### Nakazato Shouko
 
 ![Shouko](.imgs/charArt/shouko.jpg)
 

@@ -2,12 +2,12 @@
 
 ![Senren * Banka Cover Art](.imgs/coverArt/senrenBanka.jpg)
 
-## **ROUTE GUIDELINE**
+## Route Guideline
 
 > [!NOTE]
 > Must clear one route before bonus routes (Koharu & Roka) are available.
 
-### **Tomotake Yoshino**
+### Tomotake Yoshino
 
 ![Yoshino](.imgs/charArt/senrenBanka/yoshino.jpg)
 
@@ -30,9 +30,9 @@
 
 * **[SAVE 04]**
 
-08. Reassure Tomotake-san
+08. Reassure Tomotake-San
 
-### **Hitachi Mako**
+### Hitachi Mako
 
 ![Mako](.imgs/charArt/senrenBanka/mako.jpg)
 
@@ -43,7 +43,7 @@
 03. I'm a little worried...
 04. Don't say anything unnecessary
 
-### **Murasame**
+### Murasame
 
 ![Murasame](.imgs/charArt/senrenBanka/murasame.jpg)
 
@@ -54,7 +54,7 @@
 03. I'm a little worried...
 04. Don't say anything unnecessary
 
-### **Lena Liechtenauer**
+### Lena Liechtenauer
 
 ![Lena](.imgs/charArt/senrenBanka/lena.jpg)
 
@@ -64,7 +64,7 @@
 02. I'm a little worried...
 03. Don't say anything unnecessary
 
-### **Maniwa Roka (Bonus Route)**
+### Bonus Route - Maniwa Roka
 
 ![Roka](.imgs/charArt/senrenBanka/roka.jpg)
 
@@ -73,7 +73,7 @@
 01. Don't say anything unnecessary
 02. Roka-nee's
 
-### **Kurama Koharu (Bonus Route)**
+### Bonus Route - Kurama Koharu
 
 ![Koharu](.imgs/charArt/senrenBanka/koharu.jpg)
 
@@ -82,7 +82,7 @@
 01. Don't say anything unnecessary
 02. Koharu's
 
-### **Normal End**
+### Normal End
 
 * **[LOAD 03]**
 

@@ -1,13 +1,13 @@
-# **Angelic☆Chaos RE-BOOT!**
+# Angelic☆Chaos RE-BOOT!
 
 ![Angelic Chaos Cover Art](.imgs/coverArt/angelicChaos.jpg)
 
-## **ROUTE GUIDELINE**
+## Route Guideline
 
 > [!NOTE]
 > Must clear one route before bonus routes (Orie & Fumika) are available.
 
-### **Shirayuki Noa**
+### Shirayuki Noa
 
 ![Noa](.imgs/charArt/angelicChaos/noa.jpg)
 
@@ -29,14 +29,14 @@
 
 09. I want to, but...
 
-#### **Noa Bad End**
+#### Noa Bad End
 
 * **[LOAD 03]**
 
 01. I want to
 02. Do as she wishes
 
-### **Tanikaze Amane**
+### Tanikaze Amane
 
 ![Amane](.imgs/charArt/angelicChaos/amane.jpg)
 
@@ -58,17 +58,17 @@
 08. Ask about something bothering me.
 09. Go with her.
 
-### **Kohibari Kurumi**
+### Kohibari Kurumi
 
 ![Kurumi](.imgs/charArt/angelicChaos/kurumi.jpg)
 
 * **[LOAD 05]**
 
-01. Kohibari-san
+01. Kohibari-San
 02. Tell her she looks good.
 03. Stay and watch over everyone's belongings.
 
-### **Hoshikawa Kaguya**
+### Hoshikawa Kaguya
 
 ![Kaguya](.imgs/charArt/angelicChaos/kaguya.jpg)
 
@@ -83,7 +83,7 @@
 07. Kaguya.
 08. Go with her.
 
-### **Takadate Orie (Bonus Route)**
+### Bonus Route - Takadate Orie
 
 ![Orie](.imgs/charArt/angelicChaos/orie.jpg)
 
@@ -97,7 +97,7 @@
 
 04. Say it.
 
-### **Ozato Fumika (Bonus Route)**
+### Bonus Route - Ozato Fumika
 
 ![Fumika](.imgs/charArt/angelicChaos/fumika.jpg)
 
@@ -108,7 +108,7 @@
 03. Tell her she looks good.
 04. Go with her.
 
-### **Mikuni Sairi (Bad End)**
+### Bad End - Mikuni Sairi
 
 ![Sairi](.imgs/charArt/angelicChaos/sairi.jpg)
 
@@ -116,7 +116,7 @@
 
 01. I can't resist!
 
-### **Normal End**
+### Normal End
 
 * **[LOAD 06]**
 

@@ -1,6 +1,6 @@
-# **Akatsuki no Goei Principal-tachi no Kyuujitsu**
+# Akatsuki no Goei Principal-tachi no Kyuujitsu
 
-## **Route Guideline**
+## Route Guideline
 
 ![Cover Art](.imgs/coverArt/principalTachi.png)
 
@@ -8,7 +8,7 @@
 > The majority of choices do not affect which heroine's route you end up on,
 > and are merely focused on collecting extra CGs.
 
-### **Kokudou Kyouka**
+### Kokudou Kyouka
 
 ![Kyouka](.imgs/charArt/kyouka.jpg)
 
@@ -19,7 +19,7 @@
 03. Kyouka
 04. Go
 
-### **Reika bonus scene**
+### Reika bonus scene
 
 ![Reika](.imgs/charArt/reika.jpg)
 
@@ -38,14 +38,14 @@
 > 
 > Takanori bonus scene is found in main menu under `Extra, Scene Replay, Extra`
 
-### **Kurayashiki Tae**
+### Kurayashiki Tae
 
 ![Tae](.imgs/charArt/tae.jpg)
 
 01. Ok, I'll Stop now
 02. Don't do it
 
-#### **Bonus Akiko H-scene: Optional**
+#### Bonus Akiko H-scene: Optional
 
 ![Akiko](.imgs/charArt/akiko.jpg)
 
@@ -59,7 +59,7 @@
 > To simplify the steps in case you aren't interested in the bonus H-scene,
 > just choose differently from above.
 
-### **Anzu**
+### Anzu
 
 ![Anzu](.imgs/charArt/anzu.jpg)
 
