@@ -114,19 +114,19 @@
 03. Look at Kirara
 04. Look at Miyu
 05. Look at Kirara
-06. ****Avoid**** looking at Miyu - *Kirara if not using patch*
+06. **Avoid** looking at Miyu - *Kirara if not using patch*
 
 * **[SAVE 06]**
 
 07. **Avoid** looking at Gumi x3 - *Unlocks "Goldfish bowl" achievement*
 08. Look at Gumi
-09. ****Avoid**** looking at Gumi x2
+09. **Avoid** looking at Gumi x2
 10. Look up inside the Locker
 11. Look at *?* in the Shrine
 12. Look at Konomi
 13. Look at Gumi
 14. Look at Kirara
-15. ****Avoid**** looking at Kirara
+15. **Avoid** looking at Kirara
 16. Look at Miyu
 17. Look at Gumi
 18. Look at Kirara
