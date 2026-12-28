@@ -80,8 +80,9 @@
 10. Look at Tsubaki
 12. Look at Tsubaki
 13. Look at Tsubaki
-14. Look at Konsei in the Shrine - *Unlocks "Tsubaki's ending" achievement*
-15. Look at Tsubaki
+14. Look at Konsei in the Shrine
+15. Look at Tsubaki - *Unlocks "Tsubaki's ending" achievement*
+
 
 ### Bad End - The White Room
 
