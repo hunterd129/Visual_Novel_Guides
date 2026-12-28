@@ -71,15 +71,17 @@
 02. Look at Miyu
 03. Look at Gumi
 04. Look at Kirara
-05. **Avoid** looking at the audience
-06. Look at Konomi
-07. Look at the audience
-08. Look at Tsubaki
+05. Look at the audience
+06. **Avoid** looking at the audience
+07. Look at Konomi
+08. Look at the audience
 09. Look at Tsubaki
 10. Look at Tsubaki
-11. Look at Tsubaki
+10. Look at Tsubaki
 12. Look at Tsubaki
-13. Look at Konsei in the Shrine - *Unlocks "Tsubaki's ending" achievement*
+13. Look at Tsubaki
+14. Look at Konsei in the Shrine - *Unlocks "Tsubaki's ending" achievement*
+15. Look at Tsubaki
 
 ### Bad End - The White Room
 
