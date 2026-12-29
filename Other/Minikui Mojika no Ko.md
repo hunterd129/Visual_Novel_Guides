@@ -90,18 +90,20 @@
 
 * **[LOAD 03]**
 
-01. **Avoid** looking at the Shrine
+01. **Avoid** looking at *?* in the Shrine
 02. Look at Konomi
 03. Look at Gumi
-04. **Avoid** looking at Kirara
-05. Look at Miyu
-06. Look at Gumi
-07. Look at Kirara
-08. Look at the Audience
-09. Look at the Audience
-10. Look at Tsubaki
-11. Look at Tsubaki
-12. Look at Miyu - *Unlocks "The white room" achievement*
+04. **Avoid** looking at Gumi
+05. Look at kirara
+06. **Avoid** looking at Kirara
+07. Look at Miyu
+08. Look at Gumi
+09. Look at Kirara
+10. Look at the Audience
+11. Look at the Audience
+12. Look at Tsubaki
+13. Look at Tsubaki
+14. Look at Miyu - *Unlocks "The white room" achievement*
 
 ### Bad End - Konsei
 
@@ -145,7 +147,7 @@
 02. Look at Gumi
 03. **Avoid** looking at Gumi x2
 04. Look up inside the Locker
-05. **Avoid** looking up in the shrine
+05. **Avoid** looking at *?* in the shrine
 06. **Avoid** looking at Konomi
 07. Look at Gumi
 08. **Avoid** looking at Kirara x3 - *Unlocks "Origami cranes" achievement*
