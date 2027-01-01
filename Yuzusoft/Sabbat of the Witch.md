@@ -1,6 +1,6 @@
 # Sabbat of the Witch
 
-![Sabbat of the Witch cover Art](.imgs/coverArt/sabbatOfTheWitch.jpg)
+![Sabbat of the Witch cover Art](../imgs/coverArt/Yuzu/sabbatOfTheWitch.jpg)
 
 ## Route Guideline
 
@@ -9,7 +9,7 @@
 
 ### Ayachi Nene
 
-![Nene](.imgs/charArt/sabbatOfTheWitch/nene.jpg)
+![Nene](../imgs/charArt/yuzu/sabbatOfTheWitch/nene.jpg)
 
 01. Sincerely compliment her again
 
@@ -38,7 +38,7 @@
 
 ### Inaba Meguru
 
-![Meguru](.imgs/charArt/sabbatOfTheWitch/meguru.jpg)
+![Meguru](../imgs/charArt/yuzu/sabbatOfTheWitch/meguru.jpg)
 
 * **[LOAD 01]**
 
@@ -58,7 +58,7 @@
 
 ### Shiiba Tsumugi
 
-![Tsumugi](.imgs/charArt/sabbatOfTheWitch/tsumugi.jpg)
+![Tsumugi](../imgs/charArt/yuzu/sabbatOfTheWitch/tsumugi.jpg)
 
 * **[LOAD 03]**
 
@@ -66,7 +66,7 @@
 
 ### Togakushi Touko
 
-![Touko](.imgs/charArt/sabbatOfTheWitch/touko.jpg)
+![Touko](../imgs/charArt/yuzu/sabbatOfTheWitch/touko.jpg)
 
 * **[LOAD 04]**
 
@@ -74,7 +74,7 @@
 
 ### Bonus Route - Kariya Wakana
 
-![Wakana](.imgs/charArt/sabbatOfTheWitch/wakana.jpg)
+![Wakana](../imgs/charArt/yuzu/sabbatOfTheWitch/wakana.jpg)
 
 * **[LOAD 02]**
 

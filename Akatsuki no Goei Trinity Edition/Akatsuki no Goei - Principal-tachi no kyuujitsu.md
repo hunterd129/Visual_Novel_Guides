@@ -2,7 +2,7 @@
 
 ## Route Guideline
 
-![Cover Art](.imgs/coverArt/principalTachi.png)
+![Cover Art](../imgs/coverArt/akatsuki/principalTachi.png)
 
 > [!NOTE]
 > The majority of choices do not affect which heroine's route you end up on,
@@ -10,10 +10,11 @@
 
 ### Kokudou Kyouka
 
-![Kyouka](.imgs/charArt/kyouka.jpg)
+![Kyouka](../imgs/charArt/akatsuki/kyouka.jpg)
 
 01. **[Choose any]**
 02. **[Choose any]**
+
 * **[SAVE 1]**
 
 03. Kyouka
@@ -21,7 +22,7 @@
 
 ### Reika bonus scene
 
-![Reika](.imgs/charArt/reika.jpg)
+![Reika](../imgs/charArt/akatsuki/reika.jpg)
 
 * **[LOAD 1]**
 
@@ -40,19 +41,20 @@
 
 ### Kurayashiki Tae
 
-![Tae](.imgs/charArt/tae.jpg)
+![Tae](../imgs/charArt/akatsuki/tae.jpg)
 
 01. Ok, I'll Stop now
 02. Don't do it
 
 #### Bonus Akiko H-scene: Optional
 
-![Akiko](.imgs/charArt/akiko.jpg)
+![Akiko](../imgs/charArt/akatsuki/akiko.jpg)
 
 01. First floor
 02. Second floor
 03. Other choices -> Aya's room
 04. Other choices -> Reika's room (X2)
+
 * I'll go and give her the samples -> **Akiko H-scene**
 * I won't carry them today -> **Skip H-scene** Proceed to normal Tae ending
 
@@ -61,7 +63,7 @@
 
 ### Anzu
 
-![Anzu](.imgs/charArt/anzu.jpg)
+![Anzu](../imgs/charArt/akatsuki/anzu.jpg)
 
 01. I have to risk it and go outside
 02. I can't give up on it now!

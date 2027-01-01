@@ -1,6 +1,6 @@
 # Dracu-Riot! Guide
 
-![Dracu-riot! cover art](.imgs/coverArt/dracuRiot.jpg)
+![Dracu-riot! cover art](../imgs/coverArt/Yuzu/dracuRiot.jpg)
 
 ## Route Guideline
 
@@ -9,7 +9,7 @@
 
 ### Yarai Miu
 
-![Miu](.imgs/charArt/dracuRiot/miu.jpg)
+![Miu](../imgs/charArt/yuzu/dracuRiot/miu.jpg)
 
 * **[SAVE 01]**
 
@@ -25,7 +25,7 @@
 
 ### Mera Azusa
 
-![Azusa](.imgs/charArt/dracuRiot/azusa.jpg)
+![Azusa](../imgs/charArt/yuzu/dracuRiot/azusa.jpg)
 
 * **[LOAD 01]**
 
@@ -38,7 +38,7 @@
 
 ### Inamura Rio
 
-![Rio](.imgs/charArt/dracuRiot/rio.jpg)
+![Rio](../imgs/charArt/yuzu/dracuRiot/rio.jpg)
 
 * **[LOAD 02]**
 
@@ -46,15 +46,15 @@
 
 * **[SAVE 03]**
 
-02 Ask Inamura-san out as thanks
-03 I can't possibly do that
-04 Find some other way
-05 I'll be fine alone
-06 Then i'm counting with you, Inamura-san
+02. Ask Inamura-san out as thanks
+03. I can't possibly do that
+04. Find some other way
+05. I'll be fine alone
+06. Then i'm counting with you, Inamura-san
 
 ### Elina Olegovna Oven
 
-![Elina](.imgs/charArt/dracuRiot/elina.jpg)
+![Elina](../imgs/charArt/yuzu/dracuRiot/elina.jpg)
 
 * **[LOAD 02]**
 
@@ -67,7 +67,7 @@
 
 ### Bonus Route - Nicola Cepheus
 
-![Nicola](.imgs/charArt/dracuRiot/nicola.jpg)
+![Nicola](../imgs/charArt/yuzu/dracuRiot/nicola.jpg)
 
 * **[LOAD 03]**
 

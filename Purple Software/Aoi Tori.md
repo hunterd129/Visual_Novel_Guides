@@ -1,17 +1,17 @@
 # Aoi Tori
 
-![aoi tori cover art](.imgs/coverArt/aoiTori.jpg)
+![aoi tori cover art](../imgs/coverArt/purpsoft/aoiTori.jpg)
 
 ## **Route Guideline**
 
 > [!NOTE]
 > Must read first three routes before unlocking Akari's.
-> Further, *guide* being used rather loosely since getting onto any route simply requires
-> simply selecting the desired route once made available
+> Further, *guide* being used rather loosely since getting onto any route simply
+> requires simply selecting the desired route once made available
 
 ### Risa Akasabi
 
-![risa](.imgs/charArt/aoiTori/risa.jpg)
+![risa](../imgs/charArt/purpsoft/aoiTori/risa.jpg)
 
 * **[SAVE 1]**
 
@@ -19,7 +19,7 @@
 
 ### Sayo Kurosaki
 
-![sayo](.imgs/charArt/aoiTori/sayo.jpg)
+![sayo](../imgs/charArt/purpsoft/aoiTori/sayo.jpg)
 
 * **[LOAD 1]**
 
@@ -27,7 +27,7 @@
 
 ### Mary Harker
 
-![mary](.imgs/charArt/aoiTori/mary.jpg)
+![mary](../imgs/charArt/purpsoft/aoiTori/mary.jpg)
 
 * **[LOAD 1]**
 
@@ -35,7 +35,7 @@
 
 ### Akari Umino
 
-![akari](.imgs/charArt/aoiTori/akari.jpg)
+![akari](../imgs/charArt/purpsoft/aoiTori/akari.jpg)
 
 * *From Main menu, select **Akari's Story***
 

@@ -1,6 +1,6 @@
 # Senren Banka Guide
 
-![Senren * Banka Cover Art](.imgs/coverArt/senrenBanka.jpg)
+![Senren * Banka Cover Art](../imgs/coverArt/Yuzu/senrenBanka.jpg)
 
 ## Route Guideline
 
@@ -9,7 +9,7 @@
 
 ### Tomotake Yoshino
 
-![Yoshino](.imgs/charArt/senrenBanka/yoshino.jpg)
+![Yoshino](../imgs/charArt/yuzu/senrenBanka/yoshino.jpg)
 
 01. Tell her the truth
 02. I'm not so sure...
@@ -34,7 +34,7 @@
 
 ### Hitachi Mako
 
-![Mako](.imgs/charArt/senrenBanka/mako.jpg)
+![Mako](../imgs/charArt/yuzu/senrenBanka/mako.jpg)
 
 * **[LOAD 01]**
 
@@ -45,7 +45,7 @@
 
 ### Murasame
 
-![Murasame](.imgs/charArt/senrenBanka/murasame.jpg)
+![Murasame](../imgs/charArt/yuzu/senrenBanka/murasame.jpg)
 
 * **[LOAD 01]**
 
@@ -56,7 +56,7 @@
 
 ### Lena Liechtenauer
 
-![Lena](.imgs/charArt/senrenBanka/lena.jpg)
+![Lena](../imgs/charArt/yuzu/senrenBanka/lena.jpg)
 
 * **[LOAD 02]**
 
@@ -66,7 +66,7 @@
 
 ### Bonus Route - Maniwa Roka
 
-![Roka](.imgs/charArt/senrenBanka/roka.jpg)
+![Roka](../imgs/charArt/yuzu/senrenBanka/roka.jpg)
 
 * **[LOAD 04]**
 
@@ -75,7 +75,7 @@
 
 ### Bonus Route - Kurama Koharu
 
-![Koharu](.imgs/charArt/senrenBanka/koharu.jpg)
+![Koharu](../imgs/charArt/yuzu/senrenBanka/koharu.jpg)
 
 * **[LOAD 04]**
 

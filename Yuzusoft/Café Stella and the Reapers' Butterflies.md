@@ -1,6 +1,6 @@
 # Café Stella and the Reapers' Butterflies
 
-![Cafe Stella Cover Art](.imgs/coverArt/cafeStella.jpg)
+![Cafe Stella Cover Art](../imgs/coverArt/Yuzu/cafeStella.jpg)
 
 ## Route Guideline
 
@@ -9,7 +9,7 @@
 
 ### Akizuki Kanna
 
-![Kanna](.imgs/charArt/cafeStella/kanna.jpg)
+![kanna](../imgs/charArt/yuzu/cafeStella/kanna.jpg)
 
 01. Part with my memories
 
@@ -30,7 +30,7 @@
 
 ### Shiki Natsume
 
-![Natsume](.imgs/charArt/cafeStella/natsume.jpg)
+![natsume](../imgs/charArt/yuzu/cafeStella/natsume.jpg)
 
 * **[LOAD 02]**
 
@@ -48,7 +48,7 @@
 
 ### Sumizome Nozomi
 
-![Nozomi](.imgs/charArt/cafeStella/nozomi.jpg)
+![nozomi](../imgs/charArt/yuzu/cafeStella/nozomi.jpg)
 
 * **[LOAD 03]**
 
@@ -59,7 +59,7 @@
 
 ### Hiuchidani Mei
 
-![Mei](.imgs/charArt/cafeStella/mei.jpg)
+![mei](../imgs/charArt/yuzu/cafeStella/mei.jpg)
 
 * **[LOAD 04]**
 
@@ -70,7 +70,7 @@
 
 ### Bonus Route - Shioyama Suzune
 
-![Suzune](.imgs/charArt/cafeStella/suzune.jpg)
+![Suzune](../imgs/charArt/yuzu/cafeStella/suzune.jpg)
 
 * **[LOAD 05]**
 

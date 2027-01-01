@@ -1,6 +1,6 @@
 # Angelic☆Chaos RE-BOOT!
 
-![Angelic Chaos Cover Art](.imgs/coverArt/angelicChaos.jpg)
+![Angelic Chaos Cover Art](../imgs/coverArt/Yuzu/angelicChaos.jpg)
 
 ## Route Guideline
 
@@ -9,7 +9,7 @@
 
 ### Shirayuki Noa
 
-![Noa](.imgs/charArt/angelicChaos/noa.jpg)
+![Noa](../imgs/charArt/yuzu/angelicChaos/noa.jpg)
 
 * **[SAVE 01]**
 
@@ -38,7 +38,7 @@
 
 ### Tanikaze Amane
 
-![Amane](.imgs/charArt/angelicChaos/amane.jpg)
+![Amane](../imgs/charArt/yuzu/angelicChaos/amane.jpg)
 
 * **[LOAD 02]**
 
@@ -60,7 +60,7 @@
 
 ### Kohibari Kurumi
 
-![Kurumi](.imgs/charArt/angelicChaos/kurumi.jpg)
+![Kurumi](../imgs/charArt/yuzu/angelicChaos/kurumi.jpg)
 
 * **[LOAD 05]**
 
@@ -70,7 +70,7 @@
 
 ### Hoshikawa Kaguya
 
-![Kaguya](.imgs/charArt/angelicChaos/kaguya.jpg)
+![Kaguya](../imgs/charArt/yuzu/angelicChaos/kaguya.jpg)
 
 * **[LOAD 02]**
 
@@ -85,7 +85,7 @@
 
 ### Bonus Route - Takadate Orie
 
-![Orie](.imgs/charArt/angelicChaos/orie.jpg)
+![Orie](../imgs/charArt/yuzu/angelicChaos/orie.jpg)
 
 * **[LOAD 05]**
 
@@ -99,7 +99,7 @@
 
 ### Bonus Route - Ozato Fumika
 
-![Fumika](.imgs/charArt/angelicChaos/fumika.jpg)
+![Fumika](../imgs/charArt/yuzu/angelicChaos/fumika.jpg)
 
 * **[LOAD 04]**
 
@@ -110,7 +110,7 @@
 
 ### Bad End - Mikuni Sairi
 
-![Sairi](.imgs/charArt/angelicChaos/sairi.jpg)
+![Sairi](../imgs/charArt/yuzu/angelicChaos/sairi.jpg)
 
 * **[LOAD 01]**
 

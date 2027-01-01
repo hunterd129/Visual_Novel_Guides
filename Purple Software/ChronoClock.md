@@ -1,6 +1,6 @@
 # ChronoClock
 
-![ChronoClock cover art](.imgs/coverArt/chrono.jpg)
+![ChronoClock cover art](../imgs/coverArt/purpsoft/chrono.jpg)
 
 ## Route Guideline
 
@@ -10,7 +10,7 @@
 
 ### Jounouchi Makoto
 
-![Makoto](.imgs/charArt/chroClo/makoto.jpg)
+![Makoto](../imgs/charArt/purpsoft/chroClo/makoto.jpg)
 
 01. Would not turn back time
 
@@ -24,14 +24,15 @@
 
 ### Dorothy Davenport
 
-![D.D.](.imgs/charArt/chroClo/dd.jpg)
+![D.D.](../imgs/charArt/purpsoft/chroClo/dd.jpg)
 
 * **[LOAD 2]**
+
 01. I'd rather be alone with D.D.
 
 ### Sawatari Michiru
 
-![Michiru](.imgs/charArt/chroClo/Michiru.jpg)
+![Michiru](../imgs/charArt/purpsoft/chroClo/michiru.jpg)
 
 * **[LOAD 1]**
 
@@ -43,7 +44,7 @@
 
 ### Andou Misaki
 
-![Misaki](.imgs/charArt/chroClo/misaki.jpg)
+![Misaki](../imgs/charArt/purpsoft/chroClo/misaki.jpg)
 
 * **[LOAD 3]**
 
@@ -56,14 +57,14 @@
 
 ### Cro
 
-![Cro](.imgs/charArt/chroClo/cro.jpg)
+![Cro](../imgs/charArt/purpsoft/chroClo/cro.jpg)
 
 * From main menu, select "REPEAT"
 * No choices
 
 ### **Miu**
 
-![Miu](.imgs/charArt/chroClo/miu.jpg)
+![Miu](../imgs/charArt/purpsoft/chroClo/miu.jpg)
 
 * Start a new game and skip until the first choice
 

@@ -1,7 +1,7 @@
 
 # Riddle Joker
 
-![Riddle Joker Cover Art](.imgs/coverArt/riddleJoker.jpg)
+![Riddle Joker Cover Art](../imgs/coverArt/Yuzu/riddleJoker.jpg)
 
 ## Route Guideline
 
@@ -10,7 +10,7 @@
 
 ### Mitsukasa Ayase
 
-![Ayase](.imgs/charArt/riddleJoker/ayase.jpg)
+![Ayase](../imgs/charArt/yuzu/riddleJoker/ayase.jpg)
 
 * **[SAVE 01]**
 
@@ -32,7 +32,7 @@
 
 ### Arihara Nanami
 
-![Nanami](.imgs/charArt/riddleJoker/nanami.jpg)
+![Nanami](../imgs/charArt/yuzu/riddleJoker/nanami.jpg)
 
 * **[LOAD 01]**
 
@@ -47,7 +47,7 @@
 
 ### Nijouin Hazuki
 
-![Hazuki](.imgs/charArt/riddleJoker/hazuki.jpg)
+![Hazuki](../imgs/charArt/yuzu/riddleJoker/hazuki.jpg)
 
 * **[LOAD 03]**
 
@@ -55,7 +55,7 @@
 
 ### Shikibe Mayu
 
-![Mayu](.imgs/charArt/riddleJoker/mayu.jpg)
+![Mayu](../imgs/charArt/yuzu/riddleJoker/mayu.jpg)
 
 * **[LOAD 04]**
 
@@ -64,7 +64,7 @@
 
 ### Bonus Route - Mibu Chisaki
 
-![Chisaki](.imgs/charArt/riddleJoker/chisaki.jpg)
+![Chisaki](../imgs/charArt/yuzu/riddleJoker/chisaki.jpg)
 
 * **[LOAD 05]**
 

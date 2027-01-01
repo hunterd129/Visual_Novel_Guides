@@ -1,12 +1,12 @@
 # Minikui Mojika no Ko / Mokika: Truth Rears Its Ugly Head
 
-![Minikui cover art](.imgs/coverArt/mojika.jpg)
+![Minikui cover art](../imgs/coverArt/other/mojika/mojika.jpg)
 
 ## Route Guideline
 
 ### Futaba Miyu
 
-![Miyu](.imgs/charArt/mojika/miyu.jpg)
+![Miyu](../imgs/charArt/other/mojika/miyu.jpg)
 
 * **[SAVE 01]**
 
@@ -25,7 +25,7 @@
 
 ### Tsubomi Gumi
 
-![Gumi](.imgs/charArt/mojika/gumi.jpg)
+![Gumi](../imgs/charArt/other/mojika/gumi.jpg)
 
 * **[LOAD 02]**
 
@@ -47,7 +47,7 @@
 
 ### Kuki Kirara
 
-![Kirara](.imgs/charArt/mojika/kirara.jpg)
+![Kirara](../imgs/charArt/other/mojika/kirara.jpg)
 
 * **[LOAD 04]**
 
@@ -63,7 +63,7 @@
 
 ### Hana Tsubaki
 
-![Tsubaki](.imgs/charArt/mojika/tsubaki.jpg)
+![Tsubaki](../imgs/charArt/other/mojika/tsubaki.jpg)
 
 * **[LOAD 05]**
 
@@ -86,7 +86,7 @@
 
 ### Bad End - The White Room
 
-![White room](.imgs/coverArt/whiteRoom.jpg)
+![white room](../imgs/coverArt/other/mojika/whiteRoom.jpg)
 
 * **[LOAD 03]**
 
@@ -107,7 +107,7 @@
 
 ### Bad End - Konsei
 
-![Konsei](.imgs/coverArt/konsei.jpg)
+![Konsei](../imgs/coverArt/other/mojika/konsei.jpg)
 
 * **[LOAD 01]**
 
@@ -139,7 +139,7 @@
 
 ### Konomi Naruko / True End
 
-![Naruko](.imgs/charArt/mojika/naruko.jpg)
+![Naruko](../imgs/charArt/other/mojika/naruko.jpg)
 
 * **[LOAD 06]**
 

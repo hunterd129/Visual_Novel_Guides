@@ -2,11 +2,11 @@
 
 ## Route Guideline
 
-![Cover Art](.imgs/coverArt/tsumibukaki.png)
+![Cover Art](../imgs/coverArt/akatsuki/tsumibukaki.png)
 
 ### Bad End - Nikaidou Reika
 
-![Reika](.imgs/charArt/reika.jpg)
+![Reika](../imgs/charArt/akatsuki/reika.jpg)
 
 01. I should recap what happened
 02. ... I should accompany her
@@ -51,7 +51,7 @@
 
 ### Miyagawa Kiyomi
 
-![Kiyomi](.imgs/charArt/kiyomi.jpg)
+![Kiyomi](../imgs/charArt/akatsuki/kiyomi.jpg)
 
 * **[LOAD 01]**
 
@@ -74,7 +74,7 @@
 
 ### Hiiragi Akemi
 
-![Akemi](.imgs/charArt/akemi.jpg)
+![Akemi](../imgs/charArt/akatsuki/akemi.jpg)
 
 * **[LOAD 01]**
 
@@ -86,7 +86,7 @@
 06. Wait a bit before going
 07. Return to the mansion
 08. We're friends
-08. Return to the Academy
+09. Return to the Academy
 10. Nah, fuck that.
 11. I should listen to Reika
 12. Collecting things
@@ -97,7 +97,7 @@
 
 ### Tamiya Sayo
 
-![Sayo](.imgs/charArt/sayo.jpg)
+![Sayo](../imgs/charArt/akatsuki/sayo.jpg)
 
 * **[LOAD 07]**
 
@@ -105,7 +105,7 @@
 
 ### Shion
 
-![Shion](.imgs/charArt/shion.jpg)
+![Shion](../imgs/charArt/akatsuki/shion.jpg)
 
 * **[LOAD 02]**
 
@@ -128,7 +128,7 @@
 
 ### Nanjou Kaoru
 
-![Kaoru](.imgs/charArt/kaoru.jpg)
+![Kaoru](../imgs/charArt/akatsuki/kaoru.jpg)
 
 * **[load 03]**
 
@@ -150,7 +150,7 @@
 
 ### True End - Nikaidou Reika
 
-![Reika](.imgs/charArt/reika.jpg)
+![Reika](../imgs/charArt/akatsuki/reika.jpg)
 
 > [!NOTE]
 > Must clear Kaoru & Reika bad end.
@@ -164,7 +164,7 @@
 
 ### Mai
 
-![Mai](.imgs/charArt/mai.jpg)
+![Mai](../imgs/charArt/akatsuki/mai.jpg)
 
 > [!NOTE]
 > Must clear Reika true end.
@@ -183,7 +183,7 @@
 
 ### Souma Kaede
 
-![Kaede](.imgs/charArt/kaede.jpg)
+![Kaede](../imgs/charArt/akatsuki/kaede.jpg)
 
 * **[LOAD 08]**
 
@@ -194,7 +194,7 @@
 
 ### Anzu
 
-![Anzu](.imgs/charArt/anzu.jpg)
+![Anzu](../imgs/charArt/akatsuki/anzu.jpg)
 
 * **[LOAD 08]**
 
@@ -207,7 +207,7 @@
 
 ### Kanako
 
-![Kanako](.imgs/charArt/kanako.jpg)
+![Kanako](../imgs/charArt/akatsuki/kanako.jpg)
 
 * **[LOAD 09]**
 
@@ -215,7 +215,7 @@
 
 ### Haku
 
-![Haku](.imgs/charArt/haku.jpg)
+![Haku](../imgs/charArt/akatsuki/haku.jpg)
 
 * **[LOAD 09]**
 
@@ -223,7 +223,7 @@
 
 ### Nakazato Shouko
 
-![Shouko](.imgs/charArt/shouko.jpg)
+![Shouko](../imgs/charArt/akatsuki/shouko.jpg)
 
 * **[LOAD 09]**
 

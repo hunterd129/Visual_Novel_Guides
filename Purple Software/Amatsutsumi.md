@@ -1,12 +1,12 @@
 # Amatsutsumi
 
-![Amatsutsumi Cover Art](.imgs/coverArt/amatsutsumi.jpg)
+![Amatsutsumi Cover Art](../imgs/coverArt/purpsoft/amatsutsumi.jpg)
 
 ## Route guideline
 
 ### Oribe Kokoro
 
-![Kokoro](.imgs/charArt/amaTsu/kokoro.jpg)
+![Kokoro](../imgs/charArt/purpsoft/amaTsu/kokoro.jpg)
 
 * **[SAVE 1]**
 
@@ -14,7 +14,7 @@
 
 ### Asahina Kyouko
 
-![kyouko](.imgs/charArt/amaTsu/kyouko.jpg)
+![kyouko](../imgs/charArt/purpsoft/amaTsu/kyouko.jpg)
 
 * **[LOAD 1]**
 
@@ -26,7 +26,7 @@
 
 ### Koizuka Mana
 
-![mana](.imgs/charArt/amaTsu/mana.jpg)
+![mana](../imgs/charArt/purpsoft/amaTsu/mana.jpg)
 
 * **[LOAD 2]**
 
@@ -38,7 +38,7 @@
 
 ### Bad End - Minazuki Hotaru
 
-![hotaru](.imgs/charArt/amaTsu/hotaru.jpg)
+![hotaru](../imgs/charArt/purpsoft/amaTsu/hotaru.jpg)
 
 * **[LOAD 3]**
 

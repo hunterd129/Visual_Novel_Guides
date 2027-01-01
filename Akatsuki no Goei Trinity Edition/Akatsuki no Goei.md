@@ -2,7 +2,7 @@
 
 ## Route Guideline
 
-![Cover Art](.imgs/coverArt/akatsuki.png)
+![Cover Art](../imgs/coverArt/akatsuki/akatsuki.png)
 
 > [!NOTE]
 > The majority of choices do not effect which heroine's route you end up on,
@@ -14,7 +14,7 @@
 
 ### Nikaidou Reika
 
-![Reika](.imgs/charArt/reika.jpg)
+![Reika](../imgs/charArt/akatsuki/reika.jpg)
 
 01. Stay in my room
 02. Answer the phone
@@ -43,7 +43,7 @@
 
 ### Nikaidou Aya
 
-![Aya](.imgs/charArt/aya.jpg)
+![Aya](../imgs/charArt/akatsuki/aya.jpg)
 
 * [LOAD 01]
 
@@ -63,7 +63,7 @@
 
 ### Kurayashiki Tae
 
-![Tae](.imgs/charArt/tae.jpg)
+![Tae](../imgs/charArt/akatsuki/tae.jpg)
 
 * **[LOAD 01]**
 
@@ -73,7 +73,7 @@
 
 ### Tsuki
 
-![Tsuki](.imgs/charArt/tsuki.jpg)
+![Tsuki](../imgs/charArt/akatsuki/tsuki.jpg)
 
 * **[LOAD 01]**
 
@@ -88,7 +88,7 @@
 
 ### Kanzaki Moe
 
-![Moe](.imgs/charArt/moe.jpg)
+![Moe](../imgs/charArt/akatsuki/moe.jpg)
 
 * **[LOAD 01]**
 
@@ -105,7 +105,7 @@
 
 ### Nanjou Kaoru
 
-![Kaoru](.imgs/charArt/kaoru.jpg)
+![Kaoru](../imgs/charArt/akatsuki/kaoru.jpg)
 
 * **[LOAD 02]**
 

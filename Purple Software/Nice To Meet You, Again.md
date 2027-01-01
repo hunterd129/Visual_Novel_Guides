@@ -1,6 +1,6 @@
 # Nice to meet you, again
 
-![NTMYA Cover Art](.imgs/coverArt/ntmya.jpg)
+![NTMYA Cover Art](../imgs/coverArt/purpsoft/ntmya.jpg)
 
 ## Route Guideline
 
@@ -34,6 +34,7 @@
 03. *Would you like to return?* - Select "yes"
 
 ### Main End #1
+
 01. Look through the book again
 
 * **[SAVE 4]**
@@ -50,7 +51,7 @@
 
 02. Prevent the 'disappearance' from happening
 
-### Clean-up 
+### Clean-up
 
 * **[LOAD 1]**
 
@@ -67,4 +68,5 @@
 ### True End
 
 * **[LOAD 5]**
+
 01. Talk to Senpai
